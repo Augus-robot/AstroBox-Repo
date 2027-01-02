@@ -1063,7 +1063,6 @@ com.youlinself.wristling,腕上精灵,quick_app,youlinself,SpriteOnTheWrist-Rele
 com.sxm.kern.skybound,云际航线,quick_app,SXM081115,astrobox-resource-com-sxm-kern-skybound,0816e91,media/icon.webp,media/cover.webp,Kern;3D;原生游戏;云际航线,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,force_paid
 979876862233,MOLTEN 熔字,watchface,HavenMark,astrobox-resource-979876862233,be4c548,media/00_图标_熔字.webp,media/01_主图_熔字.webp,极简;动态;数据;高级,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.pal.mcbattlekern,mc大乱斗,quick_app,play3yy,astrobox-resource-com-pal-mcbattlekern,86ed738,media/MC大乱斗_应用图标_117.png,media/1798608987912.webp,mc;kern;快应用,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
-top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,c70a9c4,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb9p;xmb10p,force_paid
 xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,6afc930,media/icon.png,media/718132080832d0d813eca2237894952f.webp,快递;取件码;物流;取件;取件码Pro,xiaomi,xmrw5xring;xmws3;xmws4;xmb9p;xmb10p;xmb10;xmb9;xmws5,force_paid
 com.dreamqiu.atlas.solar,星球毁灭模拟器,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-solar,35b6cf1,media/icon.webp,media/cover.webp,AtlasHub;游戏;模拟,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979828599457,琉璃,watchface,FlashingChen,astrobox-resource-979828599457,8fd10bef30d021db62fec910d8d694194854eaf2,media/图标.png,media/liuli-cover-screen.jpg,表盘;液态玻璃;大字;息屏显示;REDMI Watch 5;REDMI Watch 6;小米 Watch S3,xiaomi,xmrw5xring;xmrw6;xmws3,
@@ -1283,3 +1282,4 @@ io.github.luckywszl.xiaoaiplus.chat,超级小爱 Plus Chat,quick_app,luckymolong
 com.xiaowu8848.doudizhu,经典单机斗地主,quick_app,xiaowu8848,doudizhu-cangku,f8aadb5,media/icon.png,media/cover-1200x800.png,斗地主;扑克;牌;单机;游戏;经典;doudizhu;ddz,xiaomi,xmrw5;xmrw6,
 com.sakurakilove.shottrick,酒鬼女神的酒诡,quick_app,Sakurakilove,astrobox-resource-com-sakurakilove-shottrick,b0c3047,media/icon.png,media/cover.webp,galgame;游戏;kern;酒鬼;酒诡;动态;3d;视频;播放;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmrw6;xmb11,paid
 com.chenhai.palmlife,掌上人生,quick_app,ch1297,astrobox-resource-com-chenhai-palmlife,f1444b6,media/icon.png,media/cover (3).png,人生模拟;互动剧情;像素风;经营;小城生活,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
+top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,b01cfd4,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb9p;xmb10p,force_paid
