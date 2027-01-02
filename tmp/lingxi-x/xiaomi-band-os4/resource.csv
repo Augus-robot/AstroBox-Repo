@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+os4,OS4图标,res_pack,lingxi-x,xiaomi-band-os4,c41da8a,media/icon-192x192.png,media/cover-1200x800.png,os;图标;os4,xiaomi,xmb10nfc;xmb10,
