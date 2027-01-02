@@ -517,7 +517,6 @@ com.pengminglang.edcdotbeat,edc光律,quick_app,mechanic42d-alt,edc-rhythm-light
 979840380251,序列_Kipfel,watchface,ChiHuan0807,979840380251_AstroBox_Release,f9f2802,序列LOGO.png,media/画板 1.png,池焕;迟缓;Kipfel;可爱;简约;多模块;轻动态,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,force_paid
 979820440803,可爱奶娃,watchface,mechanic42d-alt,astrobox-resource-979820440803,f2ac8e8,media/可爱奶娃-圆头无边图标.png,media/可爱奶娃-头图.jpg,互动表盘;可爱奶娃;熄屏显示;<__NSFW__>,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.xiaozhukeqi.xiuxianyuqiu,休闲羽球,quick_app,huangchengkeqi-spec,astrobox-resource-com-xiaozhukeqi-xiuxianyuqiu,9c19ede,media/33e9b188-887a-4400-8a1c-9d2c43439986.png,media/BCE9B2BEE783AEE4A0A8E585_300KB.jpg,羽毛球;运动;竞技;休闲;羽球人;流畅,xiaomi,xmb10p,
-979816956515,隐藏应用列表,watchface,Sakurakilove,astrobox-resource-979816956515,3f29b17,media/28691.png,media/28717.jpg,快应用;隐藏;管理;应用;列表;米环;米表,xiaomi,xmrw6,paid
 com.smalljelly.news,随身新闻,quick_app,Nyx-233,astrobox-resource-pocketnews,673ad3f,media/95004.png,media/95016.png,新闻;热点;头条;报纸,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 io.github.o_o1112.bandlevel,腕上水平仪,quick_app,O-O1112,astrobox-resource-io-github-o_o1112-bandlevel,c49c838,media/logo_192x192_circle.png,media/astrobox_cover.jpg,实用工具;水平仪;测量工具;小米手环9Pro;极简,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 io.github.o_o1112.bandbrowser,流沙浏览器,quick_app,O-O1112,astrobox-resource-io-github-o_o1112-bandbrowser,ac8735f,media/logo_192x192_circle.png,media/astrobox_cover.jpg,浏览器;实用工具;网页阅读;小米手环9Pro;无源流沙,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
@@ -1280,3 +1279,4 @@ com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resou
 p67ack,Band WIFI,canopus,Kocoe,astrobox-resource-p67ack,299af72,media/1000051276.webp,media/1000051274.jpg,wifi;联网;系统,xiaomi,xmb10p;xmb9p;xmb11;xmb11nfc,force_paid
 io.github.luckywszl.xiaoaiplus.chat,超级小爱 Plus Chat,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-xiaoaiplus-chat,01ba6fd,media/超级小爱Plus_应用图标_512x512.png,media/chat_de5de7ccf9.png,AI助手;语音输入;大模型;超级小爱,xiaomi,xmb10p,force_paid
 979881190057,Luce,watchface,JamClancy,astrobox-resource-979881190057,718caa2,media/icon.png,media/cover.jpg,指针表盘;双副盘;橙色;星期;步数;三针,xiaomi,xmb10p;xmb9p,
+979816956515,隐藏应用列表,watchface,Sakurakilove,astrobox-resource-979816956515,b6b8865,media/极简时间-图标.png,media/28717.jpg,快应用;隐藏;管理;应用;列表;米环;米表,xiaomi,xmrw6,paid
