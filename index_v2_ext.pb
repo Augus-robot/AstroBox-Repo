@@ -1,4 +1,4 @@
- ��܄�" ,����|�S"׸q����9��Y��
+ �p�.q��I�M.�+��r�f-�����PƵ��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4441,7 +4441,7 @@ force_paidp�
 com.rix19.betacloud.transporterBC. Transporter	quick_app"Rixolino*BCTransporterWatch2dc70482:media/105014.webpBmedia/105291.pngJ	transportJtrainsJbusJ	timetableJtravelRxiaomiZxmws5p�
 com.test.kernpinball霓虹弹球	quick_app"play3yy*&astrobox-resource-com-test-kernpinball20927cd3:media/1798551789308.webpBmedia/1798550972593.pngJkernJ弹球J	快应用JfixndRxiaomiZxmb10nfcZxmb10Zxmb10pZxmb9pZxmb11Zxmb11nfcp�
 979803090101	PixelTank	watchface"sukuvisuallab*	PixelTank2a3f6435:media/icon.pngBmedia/cover.pngJ表盘J像素J鱼缸J动态RxiaomiZxmb10nfcZxmb9pp�
-com.hachimi.atlas.brotato土豆兄弟other"XuebaoHachimi*+astrobox-resource-com-hachimi-atlas-brotato2f239208:media/icon.pngB#media/土豆兄弟-窄白边版.pngJ游戏J动作J生存J射击J肉鸽J单机J自动攻击J装备搭配RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+com.hachimi.atlas.brotato土豆兄弟other"XuebaoHachimi*+astrobox-resource-com-hachimi-atlas-brotato2fcf1cd8:media/icon.pngB#media/土豆兄弟-窄白边版.pngJ游戏J动作J生存J射击J肉鸽J单机J自动攻击J装备搭配RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 io.github.yoser_s.md_readerMD阅读	quick_app"yoser-s*vela-md-reader2ed23990:media/icon-512.pngBmedia/cover-3x2.pngJ阅读J文档JMDRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws5Zxmws541Zxmb11Zxmb11nfcp�
@@ -4457,8 +4457,6 @@ NengGanHui*
 cycle-vela2b64a1ec:media/logo.pngBmedia/toutu_compressed.pngJ经期管理J经期预测J女性健康RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pp�
 com.leshimeiwei.realgo真实围棋	quick_app"leshimeiwei*(astrobox-resource-com-leshimeiwei-realgo22c12255:media/icon.webpBmedia/cover.jpgJ游戏J棋类J围棋J单机J策略RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws541Zxmws5b
-force_paidp�
-979869370560全局双指	watchface"cahkcs*globalmt2f8257fd:media/gmt_icon_512.webpBmedia/GlobalMT-Cover-3x2.webpJ全局双指J多点触控J系统工具J游戏辅助J实用插件RxiaomiZxmb10nfcZxmb11nfcZxmb11Zxmb9Zxmb10pZxmb9pZxmrw6Zxmb10b
 force_paidp�
 com.dreamqiu.atlas.shelter辐射避难所other"
 Dreamqiucn*,astrobox-resource-com-dreamqiu-atlas-shelter2c907266:media/icon.pngBmedia/cover.webpJAtlasHubJ游戏J模拟RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
@@ -4646,8 +4644,7 @@ force_paidp�
 lucaswenbo*bin_orbit_pinball21a5ba2b:/media/file_00000000916c920dbade771102718127.pngB/media/file_00000000135491f5b473c670844992a4.jpgJ表盘J互动表盘J游戏J弹球J街机J休闲游戏J星空J霓虹J数字表盘RxiaomiZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb9Zxmb9pZxmws4Zxmws3Zxmb11Zxmb11nfcp�
 	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify2f7fc026:media/logo (2).pngBmedia/bcnotifybanner.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
 io.github.wildchiken.sunchaser逐日	quick_app"
-Wildchiken*SunChaser_AstroBox_Release2ef9b533:media/icon.pngBmedia/cover.webpJ飞行射击J弹幕J街机J单机J闯关J每日挑战RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
-com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint25c61092:media/paimticon.pngBmedia/3.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp�
+Wildchiken*SunChaser_AstroBox_Release2ef9b533:media/icon.pngBmedia/cover.webpJ飞行射击J弹幕J街机J单机J闯关J每日挑战RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
 canopus_managerCanopus 模块管理器	watchface"Searchstars* Canopus-Manager-AstroBox-Release2(7f87f72c930cc9f8fcee2185504fdc56f6564a17:icon.pngB	cover.pngJCanopusJ	管理器JManagerRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6j�
 enCanopus Module Manager�The on-device module manager and injector for Canopus.<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">Read the [installation guide](https://abox.run/docs/usage/canopus/install) before installing to check whether your device and firmware version are supported. Updating your firmware can make all Canopus features unavailable until the manager is updated. After each device restart, switch to this watch face and tap Run to activate Canopus again.</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">For device safety, the manager installed through AstroBox only loads modules from the official AstroBox Community source.</span>j�
 zh-HantCanopus 模組管理器�為 Canopus 模組打造的手環端管理器與注入器。<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">安裝前請先閱讀[安裝指南](https://abox.run/docs/usage/canopus/install)，確認支援的裝置及韌體版本。更新韌體後，在管理器推出相容版本之前，所有 Canopus 功能都可能無法使用。每次裝置重新啟動後，請切換到這個錶面，點選 Run 重新啟用 Canopus。</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">為維護裝置安全，從 AstroBox 安裝的 Canopus 管理器只能載入 AstroBox 官方社群來源的模組。</span>*media/zh-Hant/cover.png2
@@ -4720,9 +4717,7 @@ force_paidp�
 com.sxm.kern.starkeys星键	quick_app"	SXM081115*'astrobox-resource-com-sxm-kern-starkeys2801e953:media/icon.webpBmedia/cover.webpJ音游JKernJ音键J音乐RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb10Zxmb10nfcp�
 madan_alert环间本地日程-通知模块canopus"Sha-ma*astrobox-resource-madan_alert26f06889:media/icon-512.webpBmedia/cover-1200x800.webpJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ9 ProJ9J10J11J10 ProRxiaomiZxmb9pZxmb10pZxmb11Zxmb10Zxmb10nfcZxmb11nfcb
 force_paidp�
-kernKerncanopus"	SXM081115*astrobox-resource-kern2123d669:media/icon.webpBmedia/cover.webpJKernJ游戏引擎J原生游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmrw6p�
-com.test.kernvampire吸血鬼幸存者	quick_app"play3yy*&astrobox-resource-com-test-kernvampire2a7d305f:media/1798559151146.pngBmedia/1798558208028.webpJ吸血鬼幸存者JkernJ肉鸽JfixndRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb10pZxmb11nfcZxmb9pb
-force_paidp�
+kernKerncanopus"	SXM081115*astrobox-resource-kern2123d669:media/icon.webpBmedia/cover.webpJKernJ游戏引擎J原生游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmrw6p�
 com.hachimi.atlas.fnaf玩具熊的五夜后宫other"XuebaoHachimi*(astrobox-resource-com-hachimi-atlas-fnaf214b11e4:media/icon.pngBmedia/cover.webpJ游戏J生存J恐怖J策略J单机J
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
@@ -4765,7 +4760,7 @@ lucaswenbo*rpk_mechanics2dde04f2:media/Mechanics-icon.pngBmedia/Mechanics-ba
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 liquid_glass液态玻璃res_pack"lingxi-x*xiaomi-band-liquidglass2c391dd9:media/icon-192x192.pngBmedia/cover-1200x800.pngJ玻璃J液态J控制RxiaomiZxmb11nfcZxmb11Zxmb10nfcZxmb10p�
-space_clean空间清理canopus"bantiaoyugu*astrobox-resource-space-clean211fc789:media/icon.pngBmedia/cover.pngJ空间清理J清理J缓存JCanopusJ模块J工具RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
+space_clean空间清理canopus"bantiaoyugu*astrobox-resource-space-clean2880af22:media/icon.pngBmedia/cover.pngJ空间清理J清理J缓存JCanopusJ模块J工具RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
 com.migulu.kimikanojo君与彼女与彼女之恋	quick_app"	YHY110926*'astrobox-resource-com-migulu-kimikanojo29787d4e:%media/圆形封面-新字-书法.webpBFmedia/君与彼女-标题背景-3x2-带标题-书法字体-大字.webpJgalJ视觉小说J彼女RxiaomiZxmrw5Zxmb10pZxmrw6Zxmb9pb
 force_paidp�
@@ -4846,8 +4841,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmws3p�
 com.shuangli.orbit星弧计划	quick_app"25755886*xinghu25c39992:media/1000016020.pngBmedia/1000016021.jpgJ免费J沙盒J休闲J探索J3DRxiaomiZxmb11Zxmb11nfcZxmb9pp�
 979861126532潮庭	watchface"yezhennb*yz-band-game26bffb9d:media/56377.webpBmedia/56373.webpJ纪念碑谷J	lua表盘J游戏J潮庭RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pb
-force_paidp�
-com.pal.forgetaxkernForgeTax铸剑纳贡	quick_app"play3yy*&astrobox-resource-com-pal-forgetaxkern22738443:'media/铸剑纳贡_应用图标_117.pngB,media/铸剑纳贡_0.12.0_宣传图_3x2.webpJkernJ	快应用J铸剑纳贡RxiaomiZxmb9pZxmb10pZxmrw6b
 force_paidp�
 979849429716我的世界	watchface"	sharpice6*astrobox-resource-979849429716250d8fa5:media/MCOK.pngBmedia/mc.jpgJ我的世界J原生J	MinecraftJMCRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Zxmb9Zxmb9pb
 force_paidp�
@@ -4925,9 +4918,7 @@ force_paidp�
 979833911378
 WLAN模块	watchface"
 rain123454*astrobox-resource-979833911378286ac973:media/11914.webpBmedia/IMG_20261227_111439.pngJWLANJ模块Js5RxiaomiZxmws5Zxmws541b
-force_paidp�
-com.hz12863.poemhigh高中古诗词	quick_app"hz12863*&astrobox-resource-com-hz12863-poemhigh2bed5c2b:media/icon.pngBmedia/cover.jpgJ	古诗词J高中J语文J学习J离线RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Zxmb9Zxmws4Z
-xmws4xringp�
+force_paidp�
 com.rubbish.perf_bench性能测试	quick_app"Szechwan0302*$astrobox-resource-com-velabench-perf2beacdf6:media/logo.pngBmedia/cover_1200x800_3x2.pngJ性能测试J测试J软件RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pp�
 com.meihualu.xingfu幸福宅女养成	quick_app"	YHY110926*%astrobox-resource-com-meihualu-xingfu2eba3cc2:,media/幸福宅女养成-快应用图标.pngB;media/幸福宅女养成-9P10P-封面-3x2-1800x1200 (1).jpgJ	美少女JH游J养成RxiaomiZxmb10pZxmb9pb
 force_paidp�
@@ -4953,4 +4944,21 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11nfcZxmb9Zxmb11b
 force_paidp�
 com.tuohai.wanmeimusic更好的网易云	quick_app"guoxinyangnb-png*(astrobox-resource-com-tuohai-wanmeimusic239d9cd4:media/10739.pngBmedia/13336.pngJ	网易云J免费J听歌RxiaomiZ
-xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4p
+xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4p�
+com.hachimi.atlas.beardash熊大快跑other"XuebaoHachimi*,astrobox-resource-com-hachimi-atlas-beardash26d541bf:media/icon.webpBmedia/cover.webpJ游戏J跑酷J动作J单机J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.anipop开心消消乐other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-anipop234e5223:media/icon.pngBmedia/cover.webpJ游戏J消除J益智J单机J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hsf.kern.kcraftK Craft	quick_app"0233-wu*%astrobox-resource-com-hsf-kern-kcraft25fb6d1a:media/logo.pngBmedia/页面 1 (3).pngJ游戏J免费J我的世界RxiaomiZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pp�
+com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint29f22991:media/paimticon.pngBmedia/3.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp�
+com.test.kernvampire吸血鬼幸存者	quick_app"play3yy*&astrobox-resource-com-test-kernvampire259abdbf:media/1798559151146.pngBmedia/1798558208028.webpJ吸血鬼幸存者JkernJ肉鸽JfixndRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb10pZxmb11nfcZxmb9pZxmrw6b
+force_paidp�
+com.pal.forgetaxkernForgeTax铸剑纳贡	quick_app"play3yy*&astrobox-resource-com-pal-forgetaxkern27a804cc:'media/铸剑纳贡_应用图标_117.pngB,media/铸剑纳贡_0.12.0_宣传图_3x2.webpJkernJ	快应用J铸剑纳贡RxiaomiZxmb9pZxmb10pZxmrw6b
+force_paidp�
+979869370560全局双指	watchface"cahkcs*globalmt2131b7cd:media/gmt_icon_512.webpBmedia/GlobalMT-Cover-3x2.webpJ全局双指J多点触控J系统工具J游戏辅助J实用插件RxiaomiZxmb10nfcZxmb11nfcZxmb11Zxmb9Zxmb10pZxmb9pZxmrw6Zxmb10b
+force_paidp�
+com.hz12863.poemhigh高中古诗词	quick_app"hz12863*&astrobox-resource-com-hz12863-poemhigh2cf09e57:media/icon.pngBmedia/cover.jpgJ	古诗词J高中J语文J学习J离线RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Zxmb9Zxmws4Z
+xmws4xringp�
+979827010207Re:Zero 菜月昴王与兵	watchface"
+jimieguang*abwf-rezero-subaru2ec7c23f:media/icon.pngBmedia/cover.webpJ动漫JReZeroJ	菜月昴J版画J	扑克牌RxiaomiZxmb10pj�
+enRe:Zero Subaru: King and Pawn�Fan-made watchface for Xiaomi Smart Band 10 Pro. Two sides of Subaru on a vintage playing card. Read hours by the spade and minutes by the heart. The central coin shows the battery percentage. The battery fill turns red at 20% or below.p
