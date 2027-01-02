@@ -1272,7 +1272,6 @@ glazeui,Glaze UI 风格图标包,res_pack,shantuskat,astrobox-resource-glazeui,f
 cc.kealnb.yanggrass,羊了个羊,quick_app,Weal445,astrobox-resource-cc-kealnb-yanggrass,28667e9,media/羊了个羊-主图标.png,media/羊了个羊-宣传图.png,羊了个羊;三消;卡通;卡牌;策略解谜,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-video,e61fa2a,media/icon_1794060854995.png,media/mi-album-cover_v7_1200x800 (1).png,视频;相册;手表;手环;图片,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,force_paid
 p67ack,Band WIFI,canopus,Kocoe,astrobox-resource-p67ack,299af72,media/1000051276.webp,media/1000051274.jpg,wifi;联网;系统,xiaomi,xmb10p;xmb9p;xmb11;xmb11nfc,force_paid
-io.github.luckywszl.xiaoaiplus.chat,超级小爱 Plus Chat,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-xiaoaiplus-chat,01ba6fd,media/超级小爱Plus_应用图标_512x512.png,media/chat_de5de7ccf9.png,AI助手;语音输入;大模型;超级小爱,xiaomi,xmb10p,force_paid
 979881190057,Luce,watchface,JamClancy,astrobox-resource-979881190057,718caa2,media/icon.png,media/cover.jpg,指针表盘;双副盘;橙色;星期;步数;三针,xiaomi,xmb10p;xmb9p,
 979816956515,隐藏应用列表,watchface,Sakurakilove,astrobox-resource-979816956515,b6b8865,media/极简时间-图标.png,media/28717.jpg,快应用;隐藏;管理;应用;列表;米环;米表,xiaomi,xmrw6,paid
 com.xiaowu8848.doudizhu,经典单机斗地主,quick_app,xiaowu8848,doudizhu-cangku,f8aadb5,media/icon.png,media/cover-1200x800.png,斗地主;扑克;牌;单机;游戏;经典;doudizhu;ddz,xiaomi,xmrw5;xmrw6,
@@ -1292,3 +1291,4 @@ com.shuangli.orbit,星弧计划,quick_app,25755886,xinghu,88cc316,media/10000160
 com.mistclock.guimi,诡秘之主,quick_app,d24ce8389014fe0d3a4fdf3ad7318465,astrobox-resource-com-mistclock-guimi,ef854e5,media/file_00000000518c92119db9d768d4c4b7d6.png,media/file_000000005e7c92119c879c84a310a1e8.webp,剧情演绎;小说改编;同人创作,xiaomi,xmb10;xmb9p;xmb9;xmrw6;xmb11nfc;xmb10nfc;xmb10p;xmb11,
 com.tuohai.wanmeimusic,更好的网易云,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-wanmeimusic,2c15e53,media/10739.png,media/13336.png,网易云;免费;听歌,xiaomi,xmrw5xring;xmrw5;xmrw6;xmws5;xmws4,
 979849812164,Zip Type,watchface,yepan2695-web,zip-type-watchface,0f9c0e4,media/icon.png,media/ZipType-Denim.webp,拉链;数字表盘;动态秒针;三色;息屏显示;12小时制;24小时制,xiaomi,xmb11;xmb11nfc;xmb10;xmb10nfc;xmrw6;xmb10p,force_paid
+io.github.luckywszl.xiaoaiplus.chat,超级小爱 Plus Chat,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-xiaoaiplus-chat,5719fff,media/超级小爱Plus_应用图标_512x512.png,media/chat_de5de7ccf9.png,AI助手;语音输入;大模型;超级小爱,xiaomi,xmb10p,force_paid
