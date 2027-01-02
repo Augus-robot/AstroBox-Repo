@@ -1292,3 +1292,4 @@ com.mistclock.guimi,诡秘之主,quick_app,d24ce8389014fe0d3a4fdf3ad7318465,astr
 com.tuohai.wanmeimusic,更好的网易云,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-wanmeimusic,2c15e53,media/10739.png,media/13336.png,网易云;免费;听歌,xiaomi,xmrw5xring;xmrw5;xmrw6;xmws5;xmws4,
 979849812164,Zip Type,watchface,yepan2695-web,zip-type-watchface,0f9c0e4,media/icon.png,media/ZipType-Denim.webp,拉链;数字表盘;动态秒针;三色;息屏显示;12小时制;24小时制,xiaomi,xmb11;xmb11nfc;xmb10;xmb10nfc;xmrw6;xmb10p,force_paid
 io.github.luckywszl.xiaoaiplus.chat,超级小爱 Plus Chat,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-xiaoaiplus-chat,5719fff,media/超级小爱Plus_应用图标_512x512.png,media/chat_de5de7ccf9.png,AI助手;语音输入;大模型;超级小爱,xiaomi,xmb10p,force_paid
+io.github.luckywszl.xiaoaiplus.agent,超级小爱 Plus Agent,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-xiaoaiplus-agent,b2b48ed,media/超级小爱Plus_应用图标_512x512.png,media/agent_bae04a48d2.png,Agent;超级小爱;语音输入;AI助手;大模型,xiaomi,xmb10p,force_paid
