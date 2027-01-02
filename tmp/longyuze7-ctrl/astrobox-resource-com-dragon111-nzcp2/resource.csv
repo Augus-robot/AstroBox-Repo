@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.dragon111.nzcp2,逆转裁判2,quick_app,longyuze7-ctrl,astrobox-resource-com-dragon111-nzcp2,d24d3c0,media/icon.png,media/cover.png,法庭;文字;长剧情,xiaomi,xmb9p,force_paid
+com.dragon111.nzcp2,逆转裁判2,quick_app,longyuze7-ctrl,astrobox-resource-com-dragon111-nzcp2,4673b8d,media/icon.png,media/cover.png,法庭;文字;长剧情,xiaomi,xmb9p;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
