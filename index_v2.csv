@@ -527,7 +527,6 @@ io.github.o_o1112.trampoline,云端蹦蹦床,quick_app,O-O1112,astrobox-resource
 979808744100,幻彩流光 DIY,watchface,hrsthrt74,huancailiuguang-diy-for-astrobox,18d2c96,media/icon2.png,media/coverB.png,hrsthrt74;apple;苹果;相册表盘;DIY;ios;大数字;简约,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb9p;xmws5;xmws4xring;xmws441;xmws4;xmb11;xmb11nfc;xmws541,force_paid
 com.weather.band,微风天气,quick_app,Solan-486,astrobox-resource-com-weather-band,a84d9fe,media/Group 1 (7).png,media/Frame 311 (1).jpg,天气;微风天气;离线天气;实用工具,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 me.hixiaomi.bench,人类极限,quick_app,Hiqming,astrobox-resource-com-huohua-bench,71394e0,media/logo.png,media/fba8e9f448af18d5b1b06f404604537a.jpg,游戏;反应;认知;小游戏;合集;离线,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
-glazeui,Glaze UI 风格图标包,res_pack,shantuskat,astrobox-resource-glazeui,3279621,media/画板 35.png,media/介个.png,图标包;玻璃;资源包;ios;苹果;glaze;风格;琉璃,xiaomi,xmb10p;xmb11;xmb11nfc,force_paid
 candyui,Candy UI 风格图标包,res_pack,shantuskat,astrobox-resource-candyui,d18d7c2,media/画板 3(2).png,media/介个.png,风格;图标包;candy;糖果;山荼;ui;个性;主题;喵喵喵,xiaomi,xmb10p;xmb11;xmb11nfc,force_paid
 io.github.happylzy666.sundial,寻星,quick_app,happylzy666,astrobox-resource-com-dsh-sundial,2a596e8,media/1000066311.png,media/1000066483.png,太阳;寻找;罗盘;天文;指南针;日出日落;月相,xiaomi,xmrw6,
 979847249824,3D后室,watchface,liuhua5201314,astrobox-resource-979847249824,db53c49,media/65250.png,media/65516.jpg,3D;后室;游戏,xiaomi,xmb9;xmb9p,
@@ -1279,3 +1278,4 @@ com.linote.authenticator,腕上保险箱,quick_app,linote99,astrobox-resource-co
 979891694972,红黄蓝的构成,watchface,YetYeti,xiaomi-band-composition-in-red-yellow-blue,e15fc53,media/icon.png,media/cover.jpg,极简;几何;三原色;指针;多样式;AOD,xiaomi,xmb9p;xmb10p,
 cn.qihe.miside,米塔 MiSide,quick_app,qihe114514,astrobox-resource-cn-qihe-miside,56c42b8,media/米塔-商店图标-192.png,media/封面-1200x800.jpg,米塔;MiSide;3D;游戏;原生;动漫;剧情;kern;解密;模块;冒险;移植;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 com.chihuan.pressstart,请按下开始键,quick_app,ChiHuan0807,astrobox-resource-com-chihuan-pressstart,adde2ce,media/74b5e695-3f23-4e93-8819-3b555ffef1f5.png,media/cover.png,蔚蓝档案;游戏;kern;池焕;游戏开发部,xiaomi,xmb10p,force_paid
+glazeui,Glaze UI 风格图标包,res_pack,shantuskat,astrobox-resource-glazeui,fa70e69,media/画板 35.webp,media/介个.png,图标包;玻璃;资源包;ios;苹果;glaze;风格;琉璃,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc;xmb9p,force_paid
