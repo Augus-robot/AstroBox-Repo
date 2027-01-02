@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "io.github.luckywszl.xiaoaiplus.chat",
+  "base_entry_digest": "6dcaab7a529688ef0703170c856a944509f8f8ca0c812bf1ee57ec7ca4fdb0e3",
+  "base_catalog_commit": "650cbac4f3dec1c5ebedb76dee3f14daeec449c9",
+  "client": {
+    "version": "0.6.1",
+    "git_commit_hash": "1381e3c",
+    "build_time": "2027-01-01T22:56:34.100004400+08:00",
+    "build_user": "runneradmin"
+  }
+}
